@@ -143,7 +143,7 @@ The current program uses plain-text streak labels instead of those emojis. If th
 habit-tracker-python/
 ├── habit_tracker.py
 ├── README.md
-├── article.md
+├── building-habit-tracker-python-tkinter-pandas.md
 ├── requirements.txt
 ├── .gitignore
 ├── data/
@@ -151,7 +151,6 @@ habit-tracker-python/
 └── screenshots/
     ├── main-window.png
     ├── habit-records.png
-    ├── progress-chart.png
     └── heatmap.png
 ```
 
